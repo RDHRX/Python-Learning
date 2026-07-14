@@ -1,0 +1,80 @@
+# def make_tea():
+#     print("boil water")
+#     print("Add tea")
+#     print("Add sugar")
+#     print("Serve")
+
+#     make_tea()
+
+# #Creating my first function
+# def hello():
+#     print("Hello Aryan")
+
+#     hello()
+
+# def greet(name):
+#     print("hello",name)
+
+# greet("aryan")
+# greet("rahul")
+# greet("sakshi")
+
+#Using return statement in function
+from unittest import result
+
+# def add(a,b):
+#     return a+b
+
+# result=add(5,7)
+
+# print("result is:",result)
+
+# print("result is:",result+10)
+
+#problem 1
+# 
+
+# OR
+
+# def hello(name):
+#     print("hello",name)
+
+# hello("python")
+
+# #problem 2 square of num
+# def square(num):
+#     print("square of num is:",num**2)
+# square(6)
+
+#largest number using functions
+# def largest(a, b, c):
+#     if a >= b and a >= c:
+#         return a
+#     elif b >= a and b >= c:
+#         return b
+#     else:
+#         return c
+
+# result = largest(12, 45, 20)
+# print("Largest number is:", result)
+
+#even odd
+# def evenOdd(num):
+#     if num % 2 == 0:
+#         print("Even")
+#     else:
+#         print("Odd")
+
+# evenOdd(8)
+# evenOdd(5)
+
+#mini project
+def student(name,age):
+    print("hello",name)
+    print("student age",age)
+    print("welcome to python")
+
+name=input("Enter your name")
+age=int(input("Enter yout age"))
+
+student(name,age)
